@@ -23,4 +23,5 @@ model_assets/*.joblib
 # macOS
 .DS_Store
 
-run*_context.mdgenerate_notebooks.py
+run*_context.md
+generate_notebooks.py
