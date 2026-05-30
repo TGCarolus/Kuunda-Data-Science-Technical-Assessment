@@ -1,0 +1,26 @@
+# Credentials & secrets
+.env
+datascience_trainees_accessKeys.csv
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model assets (large files — commit selectively)
+model_assets/*.joblib
+
+# macOS
+.DS_Store
+
+run*_context.md
